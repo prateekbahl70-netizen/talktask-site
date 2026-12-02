@@ -1007,6 +1007,156 @@ html.still .t3go::after{animation-play-state:paused}
   .combo .rscene:not(:first-child){align-self:center}
 }
 @media (max-width:700px){.combo .rscene:first-child .cites2{grid-template-columns:1fr}}
+
+/* ================= one band built to DESIGN.md (D-814): six type sizes, four corners, no glow, no capitals ================= */
+.ruled{--h:clamp(28px,4vw,44px);--sub:20px;--lead:17px;--text:15px;--small:13px;padding:96px 0}
+@media (max-width:700px){.ruled{padding:56px 0}}
+.ruled .stp{font-size:var(--text);margin-bottom:16px}
+.ruled h2{font-size:var(--h);font-weight:700;letter-spacing:-.03em;line-height:1.05;max-width:12ch;margin:0 0 16px}
+.pf-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:start}
+@media (max-width:900px){.pf-grid{grid-template-columns:minmax(0,1fr);gap:48px}}
+.pf-lead{margin:0;font-size:var(--lead);line-height:1.5;color:var(--ink3);max-width:34ch}
+.pf-bench{display:flex;gap:12px;align-items:flex-start;margin-top:32px;padding-top:24px;border-top:1px solid var(--line);scroll-margin-top:96px}
+.pf-bench .medal{width:22px;height:22px;margin-top:1px}
+.pf-bench h3{margin:0 0 4px;font-size:var(--sub);font-weight:700;letter-spacing:-.02em;line-height:1.2;color:var(--ink)}
+.pf-bench p{margin:0;font-size:var(--text);line-height:1.5;color:var(--ink3)}
+.pf-bench a{color:var(--acct);text-underline-offset:3px;white-space:nowrap}
+.pf-fig{margin:0;--q:clamp(12px,1.7vw,22px);--qg:4px}      /* the two groups fill the picture column from 900 px up, and never wrap there */
+.pf-groups{display:flex;flex-wrap:wrap;gap:32px 64px;align-items:flex-start}
+.pf-g{display:grid;justify-items:start}
+.pf-name{font-size:var(--text);font-weight:600;color:var(--ink2)}
+.pf-num{margin-top:8px;font-size:var(--h);font-weight:700;letter-spacing:-.03em;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pf-me .pf-num{color:var(--acct)}
+.pf-cap{margin-top:4px;font-size:var(--small);color:var(--ink3)}
+.pf-sqs{display:grid;grid-template-columns:repeat(10,var(--q));gap:var(--qg);margin-top:16px}
+.pf-sq{display:block;width:var(--q);height:var(--q);border-radius:3px;background:var(--acc)}
+.pf-sq.q-base{background:var(--a)}
+.pf-sq.q-no{background:var(--r)}
+.pf-say{margin:24px 0 0;max-width:62ch;font-size:var(--small);line-height:1.75;color:var(--ink3)}
+.pf-k{color:var(--ink2)}
+.pf-n{white-space:nowrap}
+.pf-say .pf-sq{display:inline-block;--q:10px;margin-right:6px}
+@keyframes pfpop{from{opacity:0;transform:scale(.3)}}
+.pf-fig.in .pf-sqs .pf-sq{animation:pfpop .32s var(--ease) backwards;animation-delay:calc(var(--i)*9ms)}
+.shot .pf-sq,html.still .pf-sq{animation:none!important}
+@media (max-width:520px){.pf-fig{--q:12px;--qg:3px}.pf-groups{gap:28px}}
+
+/* ================= every band to DESIGN.md (D-815): one layer, last in the sheet ================= */
+:root{--h:clamp(28px,4vw,44px);--sub:20px;--lead:17px;--text:15px;--small:13px}
+/* the bar, the foot, the box of choices, every button and control */
+:root .bar .nav a,:root .btn,:root select{font-size:var(--text)}
+:root .bar .mark{font-size:var(--sub)}
+:root .btn,:root select,:root .stepper button{border-radius:8px}
+:root footer p,:root footer p a,:root footer .still{font-size:var(--small)}
+:root .mailbox h3,:root .mailbox .mclose{font-size:var(--sub)}
+:root .mailbox .mto,:root .mailbox .mto b{font-size:var(--text)}
+:root .tag,:root .real{font-size:var(--small)}                      /* a status tag is the one place for capitals */
+.rlead{margin:0;font-size:var(--lead);line-height:1.5;color:var(--ink3);max-width:34ch}
+/* the first screen: the picture keeps its blue box; the halo behind it and under the band goes */
+#top .pill span,#top .pill b{font-size:var(--small)}
+#top h1.h1b{font-size:clamp(30px,4.8vw,52px)}
+#top .lead{font-size:var(--lead)}
+#top::after{content:none}
+#top .rflow .lab{font:400 var(--small)/1.3 "Inter",system-ui,sans-serif;letter-spacing:0;text-transform:none;color:var(--ink3)}
+#top .fkey{font-size:var(--small)}
+#top .feng{border-radius:16px;box-shadow:none}
+#top .fname{font-size:var(--h);font-weight:700;letter-spacing:-.03em}
+#top .feng li{font-size:var(--text)}
+#top .feng li b{font-size:var(--sub)}
+/* the two cards */
+#why .tcard{border-radius:16px}
+#why .tcard h2{font-size:var(--h);letter-spacing:-.03em;line-height:1.05;max-width:12ch;margin-bottom:16px}
+#why .tlead{font-size:var(--lead);max-width:34ch}
+#why .agent{border:1px solid var(--line2);border-radius:16px;box-shadow:none}
+#why .agent .lab{margin-bottom:10px;font:600 var(--small)/1.3 "Inter",system-ui,sans-serif;letter-spacing:0;text-transform:none;color:var(--ink2)}
+#why .why p{font-size:var(--text)}
+#why .said .bad{border-radius:3px}
+@media (min-width:901px){#why .twocards{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}   /* the folder card holds the bigger picture, so it takes the wider part */
+@media (min-width:701px){#why .tcard .said{font-size:var(--sub);line-height:1.45}}   /* the quote is this card's picture: at the size of a sub-heading it fills the card beside the taller folder card */
+#why .bignum b,#checks .bignum b{font-size:var(--h);letter-spacing:-.03em}
+#why .bignum span,#checks .bignum span{font-size:var(--text)}
+#why .arch{border-radius:16px;background:var(--bg2)}
+#why .ahead b{font-size:var(--text)}
+#why .ahead span,#why .atile i,#why .atile span,#why .chip{font-size:var(--small)}
+#why .chip{letter-spacing:0}
+#why .atile{border-radius:8px}
+#why .arch .qb{font-size:var(--lead)}
+/* the checks */
+#checks h2{font-size:var(--h);letter-spacing:-.03em;line-height:1.05;max-width:16ch;margin-bottom:16px}
+#checks .duo{align-items:start}
+#checks .card2{font-size:var(--text)}
+#checks .card2 b,#checks .bandnote b,#checks .band span{font-size:var(--small)}
+#checks .bandnote b{text-transform:none;letter-spacing:0}
+/* the answer card: a real object keeps its box; its words keep to the scale */
+#try h2.h2s{font-size:var(--h);letter-spacing:-.03em;line-height:1.05;max-width:none}
+#try .rtab,#try .phead b,#try .ahead b,#try .rline,#try .rline b,#try .rline span,#try .cutrow h4,#try .cbar2 span,#try .cav,#try .cav b,#try .pbase{font-size:var(--text)}
+#try .phead span,#try .ahead span,#try .rlab,#try .rmore,#try .rleg span,#try .cbar2 small,#try .cbar2 em,#try .cutrow h4 span,#try .chipx,#try .pick label,#try .pick .fld,#try .pfoot,#try .pfoot span{font-size:var(--small)}
+#try .qb,#try .pq,#try .atab b{font-size:var(--lead)}
+#try .pnum{font-size:var(--h);letter-spacing:-.03em;line-height:1}
+#try .stepper output{font-size:var(--sub)}
+#try .rlab,#try .chipx,#try .pick label,#try .pick .fld{text-transform:none;letter-spacing:0}
+#try .rlab,#try .pick label,#try .pick .fld{font-family:"Inter",system-ui,sans-serif;font-weight:600;color:var(--ink3)}
+#try .pcard,#try .acard{border-radius:16px;background-image:none}
+#try .rchart,#try .receipt,#try .chipx{border-radius:8px}
+#try .receipt{box-shadow:none}
+#try .rline b.n,#try .rhead b.n{border-radius:3px}
+/* the closing line */
+#close.ruled{padding:96px 0}
+#close .bigline{font-size:var(--h);letter-spacing:-.03em;text-wrap:balance}
+#close .bigline em{display:block;text-wrap:balance}                              /* each sentence balances alone: no word alone on the last line, on a phone */
+/* the plans: a centred heading over a centred row */
+#plans .lab{font:500 var(--text)/1.3 "Inter",system-ui,sans-serif;letter-spacing:0;text-transform:none;color:var(--ink2)}
+#plans .plan-c .lab{font-weight:600;display:flex;align-items:center;min-height:24px}   /* with or without a tag, both cards start on one line */
+#plans .lab .tag{margin-left:10px;font:500 var(--small)/1 "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--acct);border-color:rgba(147,164,255,.45);padding:4px 9px;opacity:1}   /* the same status tag as on the folder card */
+#plans h2{font-size:var(--h);letter-spacing:-.03em;line-height:1.05;max-width:none}
+#plans .lead{font-size:var(--lead)}
+#plans .plan-c{border-radius:16px;background-image:none}
+#plans .plan-c h3,#plans .amt{font-size:var(--sub)}
+#plans .per,#plans .fmt{font-size:var(--small)}
+#plans .fmt{letter-spacing:0}
+#plans .pilot p,#plans .pilot p b{font-size:var(--text)}
+@media (max-width:700px){#close.ruled{padding:56px 0}}
+
+/* the card to try in the dress of the other four answers (D-820): the head across the card, the question, one
+   sentence with its figure, the receipt as small lines, the squares on the dark ground */
+#try #console.cdress{padding:0 20px 22px}
+#try #console.cdress>.ahead{margin:0 -20px 18px;padding:13px 20px}
+#try #console.cdress>.pq{max-width:90%;line-height:1.4}
+#try #console.cdress .pbody{display:block}
+#try #console.cdress .pbody>:first-child{margin:0 0 18px;font-size:var(--text);line-height:1.5;color:var(--ink)}
+#try #console.cdress .pbody>:first-child:has(.ok),#try #console.cdress .pnum:not(.ok)+.pbase{padding-left:14px;border-left:2px solid var(--line2)}
+#try #console.cdress .pnum{display:inline-block;font-size:var(--text);line-height:inherit;letter-spacing:0;padding:0 4px;border-radius:3px;white-space:nowrap}
+#try #console.cdress .pnum.ok{min-width:5.6ch;text-align:center;font-weight:600;color:#fff;background:rgba(76,104,255,.3)}
+#try #console.cdress .pnum.no,#try #console.cdress .pnum.nil{font:600 var(--small) "JetBrains Mono",ui-monospace,monospace;padding:4px 10px;border-radius:8px;margin:0 0 12px}
+#try #console.cdress .pnum.no{background:rgba(242,184,75,.16);color:#f2b84b}
+#try #console.cdress .pnum.nil{background:rgba(144,150,166,.18);color:#c8ccd6}
+#try #console.cdress .pbase{display:inline;margin:0;font-size:var(--text);line-height:inherit;color:var(--ink)}
+#try #console.cdress .pnum.ok+.pbase::before{content:": "}
+#try #console.cdress .pnum:not(.ok)+.pbase{display:block}
+#try #console.cdress .receipt{background:none;color:var(--ink2);padding:0;border-radius:0;-webkit-mask:none;mask:none;transform:none;font:400 var(--small)/1.45 "JetBrains Mono",ui-monospace,monospace}
+#try #console.cdress .receipt b{margin:0 0 10px;font:600 var(--small) "Inter",system-ui,sans-serif;color:var(--ink3)}
+#try #console.cdress .receipt .m{color:var(--ink3)}
+#try #console.cdress #rH>div+div{margin-top:7px}
+#try #console.cdress .receipt canvas{margin:14px 0 0}
+#try #console.cdress .receipt .tot{margin-top:10px;padding-top:8px;border-top:1px dashed var(--line2);font-weight:600;color:var(--ink)}
+#try #console.cdress .ptw{background:#0c0e13;border:1px solid var(--line);border-radius:8px;padding:8px 8px 6px}   /* the frame of the trend answer's chart, with its key inside */
+#try #console.cdress #pTrend{margin-top:0}
+#try #console.cdress .pkey{margin:6px 0 0;padding:0 4px 4px}
+@media (min-width:901px){
+  /* as the trend answer is laid: the picture on the left, the sentence and its receipt beside it */
+  #try #console.cdress{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-rows:auto auto auto auto 1fr;column-gap:26px}
+  #try #console.cdress>.pbody{grid-column:2;grid-row:3/6}
+  #try #console.cdress>.ptw{grid-column:1;grid-row:3}
+  #try #console.cdress>.pick{grid-row:4}
+}
+@media (max-width:900px){
+  #try #console.cdress .pbody{margin-bottom:18px}
+}
+@media (max-width:700px){
+  #try #console.cdress #pTrend text{font-size:20px}                 /* the frame takes 18 px of the width: the years stay near 9.5 px */
+  #try #console.cdress{padding:0 15px 18px}
+  #try #console.cdress>.ahead{margin:0 -15px 16px;padding:12px 15px}
+}
 </style>
 </head>
 <body>
@@ -1058,7 +1208,7 @@ html.still .t3go::after{animation-play-state:paused}
   </div>
 </section>
 
-<section class="sect light" id="why">
+<section class="sect light ruled" id="why">
   <div class="wrap">
     <div class="twocards">
       <div class="tcard rv">
@@ -1070,8 +1220,8 @@ html.still .t3go::after{animation-play-state:paused}
       </div>
       <div class="tcard rv" id="folder">
         <span class="stp"><b>1</b>It reads every file first<span class="tag">early access</span></span>
-        <h2>Hand it a folder. It reads each file for what it is.</h2>
-        <p class="tlead">Spreadsheets, reports, decks, scans and survey tab books go in together.</p>
+        <h2>Hand it a folder.</h2>
+        <p class="tlead">It reads each file for what it is. Spreadsheets, reports, decks, scans and survey tab books go in together.</p>
         <div class="tpic"><div class="arch dark rv" id="arch"><div class="ahead"><svg width="20" height="20" viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="3" width="20" height="13" rx="2.5" fill="none" stroke="#f6f7f9" stroke-width="1.6"/><path d="M6 16v4l4-4" fill="none" stroke="#f6f7f9" stroke-width="1.6" stroke-linejoin="round"/><rect x="5" y="7" width="3" height="5" fill="#5b76ff"/><rect x="9.5" y="9" width="3" height="3" fill="#5b76ff"/><rect x="14" y="6" width="3" height="6" fill="#c3ccff"/></svg><b>TalkTask</b><span>A test company folder</span><span class="real">early access</span></div><div class="atiles"><div class="atile use"><i>XLSX</i><span>sales_2025.xlsx</span></div><div class="atile use"><i>PDF</i><span>board_report_q4.pdf</span></div><div class="atile use"><i>DOCX</i><span>board_report_q4.docx</span></div><div class="atile"><i>DOCX</i><span>policy_v1 and v2</span></div><div class="atile"><i>XLS</i><span>survey tab book</span></div><div class="atile"><i>PDF · OCR</i><span>scan_notice.pdf</span></div></div><p class="qb" data-q="Do the report’s revenue figures match the records?">Do the report’s revenue figures match the records?</p><div class="arows" id="arows"></div></div></div>
         <div class="bignum"><b>21 files</b><span>in the test folder. One catalogue, and one question across all of it.</span></div>
       </div>
@@ -1079,13 +1229,13 @@ html.still .t3go::after{animation-play-state:paused}
   </div>
 </section>
 
-<section class="sect dark" id="checks">
+<section class="sect dark ruled" id="checks">
   <div class="wrap">
     <div class="duo flip">
       <div>
         <span class="stp"><b>2</b>It checks every sentence</span>
         <h2>Every sentence passes eight checks before you see it.</h2>
-        <ul class="ticks"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.7 2.7L16 9.6"/></svg><span>The model writes the words; the room reads them back against what it counted.</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.7 2.7L16 9.6"/></svg><span>One strike: the sentence comes out and the answer is written again, once, through every check.</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.7 2.7L16 9.6"/></svg><span>Two strikes: the room gives what it counted and says plainly what it could not say.</span></li></ul><div class="bignum"><b>272</b><span>drafts stopped by the checks since August, before anyone saw them.</span></div>
+        <p class="rlead">The model writes the words; the room reads them back against what it counted.</p><div class="bignum"><b>272</b><span>drafts stopped by the checks since August, before anyone saw them.</span></div>
       </div>
       <div class="checkpic">
         <div class="filters" aria-hidden="true"><div class="rig" id="rig"></div></div>
@@ -1096,25 +1246,27 @@ html.still .t3go::after{animation-play-state:paused}
   </div>
 </section>
 
-<section class="sect light" id="proof">
+<section class="sect light ruled" id="proof">
   <div class="wrap">
-    <div class="duo">
-      <div>
+    <div class="pf-grid">
+      <div class="pf-text">
         <span class="stp"><b>3</b>It proves it</span>
         <h2>Measured, not asserted.</h2>
-        <ul class="ticks"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.7 2.7L16 9.6"/></svg><span>Twelve questions, put to an AI agent and to TalkTask.</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.7 2.7L16 9.6"/></svg><span>Every figure, on both sides, was recounted from the rows.</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.7 2.7L16 9.6"/></svg><span>It measures whether a system can do a data scientist's job end to end: find the right files, clean them, combine them, analyse them, and reach the right answer with no help.</span></li></ul>
+        <p class="pf-lead">Every figure either side stated was recounted from the rows afterwards.</p>
+        <div class="pf-bench" id="silver"><svg class="medal" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.2 3.5l3.8 6.2 3.8-6.2"/><circle cx="12" cy="15" r="5.5"/><path d="M9.8 15l1.6 1.6 2.9-3.1"/></svg><div><h3><b>Silver</b> on the MIT benchmark, KramaBench.</h3><p>Second place on public tasks, as listed on 24 November 2026. <a href="https://kramabench.org/#leaderboard" target="_blank" rel="noopener">The scores, on kramabench.org</a></p></div></div>
       </div>
-      <div class="proofpic">
-        <div class="score rv"><div class="sc"><span class="lab" style="color:var(--r)">An AI agent</span><b>80 of 100</b><span>figures right</span></div><div class="sc t"><span class="lab">TalkTask</span><b>20 of 21</b><span>figures right</span></div></div>
-        <div class="silver rv" id="silver"><h3 class="kbh"><svg class="medal" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.2 3.5l3.8 6.2 3.8-6.2"/><circle cx="12" cy="15" r="5.5"/><path d="M9.8 15l1.6 1.6 2.9-3.1"/></svg> <b>Silver</b> on the MIT benchmark, KramaBench.</h3>
-    <p class="lead" style="margin-top:10px">Second place on public tasks, as listed on 24 November 2026.</p>
-    <p><a href="https://kramabench.org/#leaderboard" target="_blank" rel="noopener">The scores, on kramabench.org</a></p></div>
-      </div>
+      <figure class="pf-fig rv">
+        <div class="pf-groups">
+          <div class="pf-g"><span class="pf-name">An AI agent</span><b class="pf-num">80 of 100</b><span class="pf-cap">figures right</span><div class="pf-sqs" aria-hidden="true"><i class="pf-sq" style="--i:0"></i><i class="pf-sq" style="--i:1"></i><i class="pf-sq" style="--i:2"></i><i class="pf-sq" style="--i:3"></i><i class="pf-sq" style="--i:4"></i><i class="pf-sq" style="--i:5"></i><i class="pf-sq" style="--i:6"></i><i class="pf-sq" style="--i:7"></i><i class="pf-sq" style="--i:8"></i><i class="pf-sq" style="--i:9"></i><i class="pf-sq" style="--i:10"></i><i class="pf-sq" style="--i:11"></i><i class="pf-sq" style="--i:12"></i><i class="pf-sq" style="--i:13"></i><i class="pf-sq" style="--i:14"></i><i class="pf-sq" style="--i:15"></i><i class="pf-sq" style="--i:16"></i><i class="pf-sq" style="--i:17"></i><i class="pf-sq" style="--i:18"></i><i class="pf-sq" style="--i:19"></i><i class="pf-sq" style="--i:20"></i><i class="pf-sq" style="--i:21"></i><i class="pf-sq" style="--i:22"></i><i class="pf-sq" style="--i:23"></i><i class="pf-sq" style="--i:24"></i><i class="pf-sq" style="--i:25"></i><i class="pf-sq" style="--i:26"></i><i class="pf-sq" style="--i:27"></i><i class="pf-sq" style="--i:28"></i><i class="pf-sq" style="--i:29"></i><i class="pf-sq" style="--i:30"></i><i class="pf-sq" style="--i:31"></i><i class="pf-sq" style="--i:32"></i><i class="pf-sq" style="--i:33"></i><i class="pf-sq" style="--i:34"></i><i class="pf-sq" style="--i:35"></i><i class="pf-sq" style="--i:36"></i><i class="pf-sq" style="--i:37"></i><i class="pf-sq" style="--i:38"></i><i class="pf-sq" style="--i:39"></i><i class="pf-sq" style="--i:40"></i><i class="pf-sq" style="--i:41"></i><i class="pf-sq" style="--i:42"></i><i class="pf-sq" style="--i:43"></i><i class="pf-sq" style="--i:44"></i><i class="pf-sq" style="--i:45"></i><i class="pf-sq" style="--i:46"></i><i class="pf-sq" style="--i:47"></i><i class="pf-sq" style="--i:48"></i><i class="pf-sq" style="--i:49"></i><i class="pf-sq" style="--i:50"></i><i class="pf-sq" style="--i:51"></i><i class="pf-sq" style="--i:52"></i><i class="pf-sq" style="--i:53"></i><i class="pf-sq" style="--i:54"></i><i class="pf-sq" style="--i:55"></i><i class="pf-sq" style="--i:56"></i><i class="pf-sq" style="--i:57"></i><i class="pf-sq" style="--i:58"></i><i class="pf-sq" style="--i:59"></i><i class="pf-sq" style="--i:60"></i><i class="pf-sq" style="--i:61"></i><i class="pf-sq" style="--i:62"></i><i class="pf-sq" style="--i:63"></i><i class="pf-sq" style="--i:64"></i><i class="pf-sq" style="--i:65"></i><i class="pf-sq" style="--i:66"></i><i class="pf-sq" style="--i:67"></i><i class="pf-sq" style="--i:68"></i><i class="pf-sq" style="--i:69"></i><i class="pf-sq" style="--i:70"></i><i class="pf-sq" style="--i:71"></i><i class="pf-sq" style="--i:72"></i><i class="pf-sq" style="--i:73"></i><i class="pf-sq" style="--i:74"></i><i class="pf-sq" style="--i:75"></i><i class="pf-sq" style="--i:76"></i><i class="pf-sq" style="--i:77"></i><i class="pf-sq" style="--i:78"></i><i class="pf-sq" style="--i:79"></i><i class="pf-sq q-base" style="--i:80"></i><i class="pf-sq q-base" style="--i:81"></i><i class="pf-sq q-base" style="--i:82"></i><i class="pf-sq q-base" style="--i:83"></i><i class="pf-sq q-no" style="--i:84"></i><i class="pf-sq q-no" style="--i:85"></i><i class="pf-sq q-no" style="--i:86"></i><i class="pf-sq q-no" style="--i:87"></i><i class="pf-sq q-no" style="--i:88"></i><i class="pf-sq q-no" style="--i:89"></i><i class="pf-sq q-no" style="--i:90"></i><i class="pf-sq q-no" style="--i:91"></i><i class="pf-sq q-no" style="--i:92"></i><i class="pf-sq q-no" style="--i:93"></i><i class="pf-sq q-no" style="--i:94"></i><i class="pf-sq q-no" style="--i:95"></i><i class="pf-sq q-no" style="--i:96"></i><i class="pf-sq q-no" style="--i:97"></i><i class="pf-sq q-no" style="--i:98"></i><i class="pf-sq q-no" style="--i:99"></i></div></div>
+          <div class="pf-g pf-me"><span class="pf-name">TalkTask</span><b class="pf-num">20 of 21</b><span class="pf-cap">figures right</span><div class="pf-sqs" aria-hidden="true"><i class="pf-sq" style="--i:0"></i><i class="pf-sq" style="--i:1"></i><i class="pf-sq" style="--i:2"></i><i class="pf-sq" style="--i:3"></i><i class="pf-sq" style="--i:4"></i><i class="pf-sq" style="--i:5"></i><i class="pf-sq" style="--i:6"></i><i class="pf-sq" style="--i:7"></i><i class="pf-sq" style="--i:8"></i><i class="pf-sq" style="--i:9"></i><i class="pf-sq" style="--i:10"></i><i class="pf-sq" style="--i:11"></i><i class="pf-sq" style="--i:12"></i><i class="pf-sq" style="--i:13"></i><i class="pf-sq" style="--i:14"></i><i class="pf-sq" style="--i:15"></i><i class="pf-sq" style="--i:16"></i><i class="pf-sq" style="--i:17"></i><i class="pf-sq" style="--i:18"></i><i class="pf-sq" style="--i:19"></i><i class="pf-sq q-base" style="--i:20"></i></div></div>
+        </div>
+        <figcaption class="pf-say">Across twelve questions, 100 of the agent's figures could be recounted: <span class="pf-k"><span class="pf-n"><i class="pf-sq"></i>80</span> were right</span>, <span class="pf-k"><span class="pf-n"><i class="pf-sq q-no"></i>1</span> was wrong</span>, <span class="pf-k"><span class="pf-n"><i class="pf-sq q-base"></i>4</span> carried the wrong base</span>, and <span class="pf-k"><span class="pf-n"><i class="pf-sq q-no"></i>15</span> were averages of answer codes, which mean nothing</span>. 21 of the room's could: <span class="pf-k"><span class="pf-n"><i class="pf-sq"></i>20</span> right</span>, <span class="pf-k"><span class="pf-n"><i class="pf-sq q-base"></i>1</span> with the wrong base</span>.</figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
-<section class="sect dark" id="try">
+<section class="sect dark ruled" id="try">
   <div class="wrap">
     <span class="stp"><b>4</b>It answers, with receipts</span>
     <h2 class="h2s">Get an answer counted from the rows.</h2>
@@ -1128,13 +1280,12 @@ html.still .t3go::after{animation-play-state:paused}
           <div class="rscene"><p class="qb" data-q="Do people prefer baseball or soccer?">Do people prefer baseball or soccer?</p><div data-b="560"><span class="chipx n">Not in the data</span><p class="rline">No held question measures whether people prefer baseball or soccer.</p></div><div data-b="400"><span class="rlab">Its answer</span><p class="rline">The survey does not ask about baseball or soccer. Is there another held topic you meant, or would you like to see what related questions the survey does contain?</p></div></div>
           <div class="rscene"><p class="qb" data-q="How has the share of married people changed from the 1970s to the 2020s?">How has the share of married people changed from the 1970s to the 2020s?</p><div data-b="640"><p class="rline">'married' among from 1970: <b class="n">68.2%</b> in the 1970s (base 10,361) <span class="nb">-&gt;</span> <b class="n">45.7%</b> in the 2020s (base 6,809), -22.5 points.</p></div><p class="qb" data-q="dig into that">dig into that</p><div class="rcuts"><div class="cutrow" data-b="340"><h4>by age of respondent<span>27.8 points apart</span></h4><div class="cbar2"><span>under 30</span><small>54.4% → 18.8%</small><i style="width:89.0%"></i><em>−35.6</em></div><div class="cbar2"><span>60 and over</span><small>57.7% → 49.9%</small><i style="width:19.5%"></i><em>−7.8</em></div></div><div class="cutrow" data-b="340"><h4>by total family income<span>25.6 points apart</span></h4><div class="cbar2"><span>$20,000-$34,999</span><small>70.3% → 34.2%</small><i style="width:90.3%"></i><em>−36.1</em></div><div class="cbar2"><span>$60,000 and over</span><small>82.2% → 71.7%</small><i style="width:26.2%"></i><em>−10.5</em></div></div><div class="cutrow" data-b="340"><h4>by r's highest degree<span>19.9 points apart</span></h4><div class="cbar2"><span>less than high school</span><small>65.7% → 32.6%</small><i style="width:82.8%"></i><em>−33.1</em></div><div class="cbar2"><span>graduate</span><small>73.9% → 60.7%</small><i style="width:33.0%"></i><em>−13.2</em></div></div><div class="cutrow" data-b="340"><h4>by the groups<span>19.5 points apart</span></h4><div class="cbar2"><span>New parents</span><small>90.5% → 69.6%</small><i style="width:52.2%"></i><em>−20.9</em></div><div class="cbar2"><span>Retired and comfortable</span><small>52.6% → 51.2%</small><i style="width:3.5%"></i><em>−1.4</em></div></div></div></div>
         </div></div>
-      <div class="acard dark cview" id="console">
-        <div class="ahead"><svg width="20" height="20" viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="3" width="20" height="13" rx="2.5" fill="none" stroke="#f6f7f9" stroke-width="1.6"/><path d="M6 16v4l4-4" fill="none" stroke="#f6f7f9" stroke-width="1.6" stroke-linejoin="round"/><rect x="5" y="7" width="3" height="5" fill="#5b76ff"/><rect x="9.5" y="9" width="3" height="3" fill="#5b76ff"/><rect x="14" y="6" width="3" height="6" fill="#c3ccff"/></svg><b>TalkTask</b><span>General Social Survey · <span id="pUni"></span> people · <span id="pSpan"></span></span></div>
+      <div class="acard dark cview cdress" id="console">
+        <div class="ahead"><svg width="20" height="20" viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="3" width="20" height="13" rx="2.5" fill="none" stroke="#f6f7f9" stroke-width="1.6"/><path d="M6 16v4l4-4" fill="none" stroke="#f6f7f9" stroke-width="1.6" stroke-linejoin="round"/><rect x="5" y="7" width="3" height="5" fill="#5b76ff"/><rect x="9.5" y="9" width="3" height="3" fill="#5b76ff"/><rect x="14" y="6" width="3" height="6" fill="#c3ccff"/></svg><b>TalkTask</b><span>General Social Survey · <span id="pUni"></span> people · <span id="pSpan"></span></span><span class="real">One to try</span></div>
         <p class="pq" id="pQ" aria-live="polite"></p>
         <div class="pbody">
           <div>
-            <div class="pnum" id="pNum" aria-live="polite"></div>
-            <p class="pbase" id="pBase"></p>
+            <div class="pnum" id="pNum" aria-live="polite"></div><p class="pbase" id="pBase"></p>
           </div>
           <div class="receipt prec" id="pRec" aria-live="polite">
             <b id="rT"></b><div id="rH"></div>
@@ -1142,8 +1293,8 @@ html.still .t3go::after{animation-play-state:paused}
             <div class="tot" id="rTot"></div>
           </div>
         </div>
-        <svg id="pTrend" viewBox="0 0 600 160" role="img" aria-label="The same question in every year of the survey. Drag to change the year."></svg>
-        <div class="pkey"><span><svg width="10" height="10"><circle cx="5" cy="5" r="3.5" fill="#5b76ff"/></svg>counted</span><span><svg width="10" height="10"><circle cx="5" cy="5" r="3.5" fill="none" stroke="#f2b84b" stroke-width="1.4"/></svg>under 100 people: no figure</span><span><svg width="10" height="10"><path d="M5 1v8" stroke="#9096a6" stroke-width="1.4"/></svg>not asked that year</span><span>Drag across the chart to change the year.</span></div>
+        <div class="ptw"><svg id="pTrend" viewBox="0 0 600 160" role="img" aria-label="The same question in every year of the survey. Drag to change the year."></svg>
+        <div class="pkey"><span><svg width="10" height="10"><circle cx="5" cy="5" r="3.5" fill="#5b76ff"/></svg>counted</span><span><svg width="10" height="10"><circle cx="5" cy="5" r="3.5" fill="none" stroke="#f2b84b" stroke-width="1.4"/></svg>under 100 people: no figure</span><span><svg width="10" height="10"><path d="M5 1v8" stroke="#9096a6" stroke-width="1.4"/></svg>not asked that year</span><span>Drag across the chart to change the year.</span></div></div>
         <div class="pick">
           <label>Who<select id="pWho"></select></label>
           <label>What<select id="pWhat"></select></label>
@@ -1158,20 +1309,20 @@ html.still .t3go::after{animation-play-state:paused}
   </div>
 </section>
 
-<section class="sect light" id="close">
+<section class="sect light ruled" id="close">
   <div class="wrap">
     <p class="bigline rv">You ask. TalkTask counts and checks.<br><em>The judgement stays with you.</em></p>
   </div>
 </section>
 
-<section class="sect dark ctr" id="plans">
+<section class="sect dark ctr ruled" id="plans">
   <div class="wrap">
-    <span class="lab" style="color:var(--v)">Plans</span>
+    <span class="lab">Plans</span>
     <h2>One product. Two plans, by what you bring.</h2>
     <p class="lead">Both count every figure themselves, show where each one came from, and say so when the data cannot carry the claim. The second also reads the reports.</p>
     <div class="plans">
       <div class="plan-c rv">
-        <span class="lab" style="color:var(--g)">Tables</span>
+        <span class="lab">Tables</span>
         <h3>Surveys, spreadsheets and databases.</h3>
         <p class="for">Every figure counted from your rows, with its receipt.</p>
         <div class="price"><span class="amt">On request</span><span class="per">per seat, per month</span></div>
@@ -1187,7 +1338,7 @@ html.still .t3go::after{animation-play-state:paused}
         <a class="btn ghost" href="mailto:hello@talktask.si?subject=TalkTask%20trial%3A%20Tables">Ask for a Tables trial</a>
       </div>
       <div class="plan-c docs rv">
-        <span class="lab" style="color:var(--v)">Tables + Documents<span class="tag">early access</span></span>
+        <span class="lab">Tables + Documents<span class="tag">early access</span></span>
         <h3>A folder: the records and the reports on them.</h3>
         <p class="for">Everything in Tables, and the reports read page by page.</p>
         <div class="price"><span class="amt">On request</span><span class="per">per seat, per month</span></div>
@@ -1257,16 +1408,16 @@ document.querySelectorAll(".fig").forEach(f => f.addEventListener("click", () =>
 const READS = ["Excel", "CSV", "SPSS", "Stata", "Parquet", "JSON", "Triple-S", "zips of many tables", "Postgres", "BigQuery", "Snowflake^", "Salesforce^", "PDF reports*", "Word*", "PowerPoint*", "scans, by OCR*", "survey tab books*"];
 
 const REG = [
-  {r: "North", rec: 1863461.11, said: 1930000, quote: "North revenue for 2025 was £1.93m, our strongest region.", verdict: "DIFFERS", cls: "d",
+  {r: "North", rec: 1863461.11, said: 1930000, quote: "North revenue for 2025 was £1.93m, our strongest region.", verdict: "Differs", cls: "d",
    head: "The report is £66,538.89 above the records.", said2: "3.4% of the stated figure. No file states why, so the room does not guess.",
    lines: ["<b>ROOM:</b> =SUMIFS(revenue_gbp, region, \"North\") over sales_2025.xlsx · Sales (720 rows) = 1,863,461.11", "<b>LINK:</b> the workbook's own Summary cell B4 is =SUMIFS(Sales!H:H,Sales!B:B,\"North\"); run again on the rows it gives 1,863,461.11; the file saved 1,863,461.11 - agrees", "<b>ONE DOCUMENT IN TWO FORMATS:</b> the .docx and the .pdf hold the same words and figures - counted once"]},
-  {r: "South", rec: 1842430.66, said: 1800000, band: [1750000, 1850000], quote: "South revenue was £1.8m.", verdict: "AGREES", cls: "a",
+  {r: "South", rec: 1842430.66, said: 1800000, band: [1750000, 1850000], quote: "South revenue was £1.8m.", verdict: "Agrees", cls: "a",
    head: "Within the report's own rounding.", said2: "£1.8m stands for 1,750,000 to 1,850,000, and the records' 1,842,430.66 falls inside it.",
    lines: ["<b>ROOM:</b> =SUMIFS(revenue_gbp, region, \"South\") over sales_2025.xlsx · Sales (720 rows) = 1,842,430.66", "<b>LINK:</b> Summary cell B5, run again on the rows, gives 1,842,430.66; the file saved the same - agrees"]},
-  {r: "West", rec: 1756385.62, net: 1665806.44, said: 1670000, band: [1665000, 1675000], quote: "West revenue was £1.67m, net of returns.", verdict: "AGREES, ONCE RETURNS ARE OUT", cls: "a",
+  {r: "West", rec: 1756385.62, net: 1665806.44, said: 1670000, band: [1665000, 1675000], quote: "West revenue was £1.67m, net of returns.", verdict: "Agrees, once returns are out", cls: "a",
    head: "The report is net of returns. The records are gross.", said2: "1,756,385.62 gross, less 90,579.18 of West returns, is 1,665,806.44: £1.67m, as the report says.",
    lines: ["<b>ROOM:</b> =SUMIFS(revenue_gbp, region, \"West\") = 1,756,385.62", "<b>ROOM:</b> =SUMIFS(returns_gbp, region, \"West\") = 90,579.18", "<b>ROOM:</b> the first less the second = 1,665,806.44, over the same 720 rows"]},
-  {r: "East", rec: 2193876.16, said: null, quote: null, verdict: "NOT IN THE REPORT", cls: "n",
+  {r: "East", rec: 2193876.16, said: null, quote: null, verdict: "Not in the report", cls: "n",
    head: "The report gives no East figure.", said2: "The records hold one: 2,193,876.16. Nothing is set beside it, so there is nothing to agree or differ.",
    lines: ["<b>ROOM:</b> =SUMIFS(revenue_gbp, region, \"East\") over sales_2025.xlsx · Sales (720 rows) = 2,193,876.16"]},
 ];
@@ -1281,9 +1432,9 @@ const CHECKS = [
   ["denial", "var(--b)", "'The data does not hold this', said of something it does hold."],
   ["register", "var(--v)", "Statistics jargon the reader did not ask for."],
 ];
-let rig = `<div class="card2" style="left:0"><b>THE DRAFT</b>“'A great deal' fell from 51.7% to 26.8%…”</div><div class="beam" style="left:190px;width:700px"></div>`;
+let rig = `<div class="card2" style="left:0"><b>The draft</b>“'A great deal' fell from 51.7% to 26.8%…”</div><div class="beam" style="left:190px;width:700px"></div>`;
 CHECKS.forEach(([n, c], i) => rig += `<div class="pane${i % 2 ? " lo" : ""}" data-i="${i}" data-n="${n}" style="--c:${c};left:${232 + i * 72}px"></div>`);
-rig += `<div class="card2 out" style="left:880px"><b>THE ANSWER</b>Every figure found in what the room counted. Ships, with receipts.</div>`;
+rig += `<div class="card2 out" style="left:880px"><b>The answer</b>Every figure found in what the room counted. Ships, with receipts.</div>`;
 $("#rig").innerHTML = rig;
 $("#bands").innerHTML = CHECKS.map(([n, c], i) => `<button type="button" class="band" data-i="${i}" aria-pressed="false"><i style="background:${c}"></i><span>${n}</span></button>`).join("");
 function pick(i) {
@@ -1371,7 +1522,7 @@ const P = {"floor":100,"universe":65015,"held":75699,"years":[1972,1973,1974,197
     cv.style.display = n ? "block" : "none";  // shown first: a hidden canvas has no width, and the old picture stayed
     const me = ++run, W = cv.clientWidth, dpr = Math.min(2, window.devicePixelRatio || 1);
     if (!n || !W) return;
-    const pitch = Math.max(3, Math.min(15, Math.floor(Math.sqrt(W * 150 / n)))), cols = Math.floor(W / pitch), H = Math.ceil(n / cols) * pitch, sz = pitch - 1;
+    const pitch = Math.max(3, Math.min(15, Math.floor(Math.sqrt(W * 96 / n)))), cols = Math.floor(W / pitch), H = Math.ceil(n / cols) * pitch, sz = pitch - 1;
     cv.width = W * dpr; cv.height = H * dpr; cv.style.height = H + "px"; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     const t0 = performance.now(), rh = H / n, h0 = Math.max(1, rh - .5);
     (function frame(now) {
@@ -1380,7 +1531,7 @@ const P = {"floor":100,"universe":65015,"held":75699,"years":[1972,1973,1974,197
       ctx.clearRect(0, 0, W, H);
       for (let i = 0; i < n; i++) {
         const t = Math.max(0, Math.min(1, (T - i / n * 460) / 520)), e = 1 - Math.pow(1 - t, 3), tx = (i % cols) * pitch, ty = Math.floor(i / cols) * pitch;
-        ctx.fillStyle = lit && i < k && t === 1 ? "#2b44ff" : "#cdd2d8";
+        ctx.fillStyle = lit && i < k && t === 1 ? "#5b76ff" : "#363c4d";
         ctx.fillRect(tx * e, i * rh + (ty - i * rh) * e, W + (sz - W) * e, h0 + (sz - h0) * e);
       }
       if (T < 1000) requestAnimationFrame(frame);
@@ -1427,7 +1578,7 @@ const P = {"floor":100,"universe":65015,"held":75699,"years":[1972,1973,1974,197
       $("#rT").textContent = `Receipt for ${pct.toFixed(1)}%`; $("#rTot").textContent = `${nf(k)} of ${nf(n)} = ${pct.toFixed(1)}%`;
     } else {
       tick++; shown = 0;
-      num.textContent = kind === "no" ? "No figure." : "Not in the data.";
+      num.textContent = kind === "no" ? "Too few people" : "Not in the data";
       $("#pBase").textContent = kind === "no" ? `Only ${nf(n)} ${ppl} answered in ${st.y}. The room gives no figure on fewer than ${FL} people.` : `The survey did not ask this question in ${st.y}. The room says so, and stops.`;
       $("#rT").textContent = kind === "no" ? `Refused: under ${FL} people` : "Nothing to count";
       $("#rTot").textContent = kind === "no" ? `${nf(n)} is under ${FL}. No figure is given.` : `No one was asked in ${st.y}.`;
@@ -1587,7 +1738,7 @@ const resting = () => document.hidden || document.documentElement.classList.cont
   const card = $("#replay"); if (!card) return;
   const tabs = [...card.querySelectorAll(".rtab")], scenes = [...card.querySelectorAll(".rscene")], views = [...card.querySelectorAll(".cview")];
   const SC = [0, -1, 1, 2, 3];                              // a name's scene; -1 is the card a visitor can try
-  let cur = 0, auto = false, stop = () => {};
+  let cur = 0, auto = false, picked = false, stop = () => {};
   function play(i, typed) {
     stop(); cur = i; const s = SC[i];
     tabs.forEach((t, j) => { t.setAttribute("aria-pressed", j === i); t.classList.remove("run"); });
@@ -1598,9 +1749,9 @@ const resting = () => document.hidden || document.documentElement.classList.cont
     if (s >= 0) stop = beats(scenes[s], typed, done); else { stop = () => {}; done(); }
   }
   card.addEventListener("animationend", e => { if (auto && e.animationName === "fill" && e.target.closest(".rtab")) play((cur + 1) % tabs.length, true); });
-  card.addEventListener("click", e => { const b = e.target.closest(".rtab"); if (b) { auto = false; play(tabs.indexOf(b), false); } });
+  card.addEventListener("click", e => { const b = e.target.closest(".rtab"); if (b) { auto = false; picked = true; play(tabs.indexOf(b), false); } });
   $("#console").addEventListener("pointerdown", () => { if (auto) { auto = false; tabs[cur].classList.remove("run"); } });   // a visitor who touches the card keeps it
-  new IntersectionObserver((es, o) => { if (es[0].isIntersecting && !document.hidden && !document.documentElement.classList.contains("shot")) { o.disconnect(); auto = true; card.classList.add("live"); play(0, true); } }, {threshold: .2}).observe(card);
+  new IntersectionObserver((es, o) => { if (picked) return o.disconnect(); if (es[0].isIntersecting && !document.hidden && !document.documentElement.classList.contains("shot")) { o.disconnect(); auto = true; card.classList.add("live"); play(0, true); } }, {threshold: .2}).observe(card);
   new IntersectionObserver(es => card.classList.toggle("off", !es[0].isIntersecting)).observe(card);
 })();
 
